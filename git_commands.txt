@@ -8,3 +8,4 @@ git status
 git remote set-url
 git push origin master
 git log
+This is some new changes
