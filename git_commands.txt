@@ -1,0 +1,10 @@
+git status
+git add
+git add.
+git commit
+git remove
+git restore
+git status
+git remote set-url
+git push origin master
+git log
